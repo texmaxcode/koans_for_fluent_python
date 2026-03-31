@@ -1,0 +1,11 @@
+[project]
+name = "koans-for-fluent-python-inspired"
+version = "0.1.0"
+description = "Unittest koans inspired by advanced Python topics."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.unittest]
+# (unittest has no standardized pyproject config; present for editors)
+
